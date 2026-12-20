@@ -1,0 +1,12 @@
+{
+  "name": "LabPro - إدارة معامل التحاليل",
+  "short_name": "LabPro",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/app/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#060b1b",
+  "theme_color": "#060b1b",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

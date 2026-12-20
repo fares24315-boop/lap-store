@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LabPro - برنامج إدارة معامل التحاليل الطبية</title>
+<meta name="description" content="برنامج عربي لإدارة معامل التحاليل: المرضى والفواتير الضريبية والنتائج والتقارير بالنتيجة السابقة، مع رسائل واتساب والحجز والمخزون والمصروفات ومساعد ذكي. يعمل بدون إنترنت.">
+<link rel="canonical" href="https://YOUR-DOMAIN/">
+<meta name="theme-color" content="#060b1b">
+<!-- توثيق جوجل: بعد ما تضيف الموقع في Search Console وتختار طريقة (وسم HTML) الصق الوسم هنا -->
+<!-- <meta name="google-site-verification" content="ضع_الكود_هنا"> -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="LabPro">
+<meta property="og:title" content="LabPro - برنامج إدارة معامل التحاليل الطبية">
+<meta property="og:description" content="مرضى، فواتير ضريبية، نتائج وتقارير بالنتيجة السابقة، واتساب، حجز، مخزون ومساعد ذكي. يعمل بدون إنترنت.">
+<meta property="og:url" content="https://YOUR-DOMAIN/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LabPro","alternateName":"برنامج إدارة معامل التحاليل","applicationCategory":"BusinessApplication","operatingSystem":"Web, Windows","inLanguage":"ar","url":"https://YOUR-DOMAIN/","description":"برنامج عربي لإدارة معامل التحاليل الطبية: المرضى والفواتير والنتائج والتقارير والحجز والمخزون."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"هل البرنامج يحتاج إنترنت؟","acceptedAnswer":{"@type":"Answer","text":"لا. بعد فتحه أول مرة يعمل بدون إنترنت، والإنترنت مطلوب فقط لإرسال رسائل واتساب أو لاستخدام التحليل بالذكاء الاصطناعي الاختياري."}},
+{"@type":"Question","name":"أين تُحفظ بيانات المرضى؟","acceptedAnswer":{"@type":"Answer","text":"على جهازك أنت داخل المتصفح، ولا تُرفع إلى أي خادم. ويمكنك أخذ نسخة احتياطية عادية أو مشفرة بكلمة مرور من الإعدادات."}},
+{"@type":"Question","name":"هل يدعم أسماء التحاليل بالعربي والإنجليزي؟","acceptedAnswer":{"@type":"Answer","text":"نعم. لكل تحليل اسم عربي وإنجليزي، ويمكن إضافة تحليلات جديدة بحقول متعددة ومدى طبيعي حسب النوع والسن."}},
+{"@type":"Question","name":"هل الذكاء الاصطناعي بيشخّص المرضى؟","acceptedAnswer":{"@type":"Answer","text":"لا. المساعد يقترح ملاحظات ويكتشف الأخطاء المحتملة كمسودة للدكتور، والقرار النهائي دائماً للطبيب."}}]}
+</script>
+<style>
+:root{--bg:#060b1b;--tx:#e6f0ff;--mut:#8da2c8;--pri:#3ee6d3;--pri2:#8b6cff;--bd:rgba(130,170,255,.18);--card:rgba(18,28,60,.55)}
+*{box-sizing:border-box}html{background:var(--bg);scroll-behavior:smooth}
+body{margin:0;font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;color:var(--tx);line-height:1.75;font-size:16px;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:-20%;z-index:-1;background:radial-gradient(40% 35% at 20% 22%,rgba(62,230,211,.20),transparent 70%),radial-gradient(35% 40% at 82% 16%,rgba(139,108,255,.26),transparent 70%),radial-gradient(45% 40% at 60% 90%,rgba(255,107,129,.12),transparent 70%);filter:blur(28px);animation:drift 28s ease-in-out infinite alternate}
+.w{max-width:1080px;margin:auto;padding:0 22px}
+header{display:flex;align-items:center;gap:12px;padding:18px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:20px;letter-spacing:.5px}.logo svg{width:34px;height:34px;animation:spin 16s linear infinite}
+.sp{flex:1}
+.btn{display:inline-block;padding:11px 24px;border-radius:12px;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#04141a;text-decoration:none;font-weight:600;transition:transform .2s,box-shadow .3s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px -12px rgba(62,230,211,.7)}
+.btn.s{background:none;color:var(--pri);border:1px solid var(--bd)}
+.hero{padding:70px 0 54px;text-align:center}
+.hero h1{font-size:clamp(34px,6vw,60px);line-height:1.25;margin:0 0 16px;font-weight:600;animation:rise .8s both}
+.hero h1 span{background:linear-gradient(90deg,var(--pri),var(--pri2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:680px;margin:0 auto 28px;color:var(--mut);font-size:18px;animation:rise .8s .1s both}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;animation:rise .8s .2s both}
+.pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:26px;animation:rise .8s .3s both}
+.pills i{font-style:normal;font-size:13px;padding:4px 14px;border:1px solid var(--bd);border-radius:999px;background:var(--card);color:var(--mut)}
+h2{font-size:30px;margin:0 0 8px;font-weight:600;text-align:center}.sub{text-align:center;color:var(--mut);margin:0 0 34px}
+section{padding:46px 0}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.c{position:relative;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px;backdrop-filter:blur(14px);transition:transform .3s,border-color .3s,box-shadow .3s}
+.c:hover{transform:translateY(-4px);border-color:rgba(62,230,211,.5);box-shadow:0 18px 40px -22px rgba(62,230,211,.6)}
+.c h3{margin:0 0 6px;font-size:18px;font-weight:600}.c p{margin:0;color:var(--mut);font-size:15px}
+.n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#04141a;font-weight:600;margin-bottom:10px}
+details{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:500;font-size:17px}details p{color:var(--mut);margin:10px 0 0}
+.note{max-width:760px;margin:0 auto;text-align:center;color:var(--mut);font-size:14px;border:1px dashed var(--bd);border-radius:14px;padding:14px 18px}
+footer{padding:34px 0 46px;text-align:center;color:var(--mut);font-size:14px;border-top:1px solid var(--bd);margin-top:30px}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes drift{to{transform:translate(4%,3%) scale(1.12)}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="w">
+<header>
+  <div class="logo"><svg viewBox="0 0 48 48" fill="none" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><ellipse cx="24" cy="24" rx="19" ry="7.5" stroke="#3ee6d3"/><ellipse cx="24" cy="24" rx="19" ry="7.5" transform="rotate(60 24 24)" stroke="#8b6cff"/><ellipse cx="24" cy="24" rx="19" ry="7.5" transform="rotate(120 24 24)" stroke="#3ee6d3"/><circle cx="24" cy="24" r="3.6" fill="#3ee6d3" stroke="none"/></svg>LabPro</div>
+  <div class="sp"></div><a class="btn s" href="#faq">أسئلة شائعة</a><a class="btn" href="/app/">افتح البرنامج</a>
+</header>
+<main>
+<div class="hero">
+  <h1>برنامج <span>إدارة معامل التحاليل</span> بالعربي</h1>
+  <p>من تسجيل المريض حتى طباعة التقرير بالنتيجة السابقة: فواتير ضريبية، حجز ومتابعة، رسائل واتساب، مخزون ومصروفات، ومساعد ذكي يراجع النتائج قبل الاعتماد. يعمل بدون إنترنت وبياناتك على جهازك.</p>
+  <div class="cta"><a class="btn" href="/app/">ابدأ الآن</a><a class="btn s" href="#features">شوف المميزات</a></div>
+  <div class="pills"><i>عربي / English</i><i>يعمل Offline</i><i>وضع داكن وفاتح</i><i>نسخ احتياطي مشفر</i></div>
+</div>
+
+<section id="features">
+  <h2>كل اللي يحتاجه المعمل في مكان واحد</h2><p class="sub">مميزات شغّالة فعلاً في البرنامج</p>
+  <div class="g">
+    <div class="c"><h3>المرضى والتصنيفات</h3><p>ملف لكل مريض، تصنيفات بخصم تلقائي، محفظة رصيد ونقاط ولاء، وسجل كامل للزيارات والنتائج.</p></div>
+    <div class="c"><h3>تحاليل بالعربي والإنجليزي</h3><p>أضف أي تحليل بحقول متعددة ومدى طبيعي وحرج حسب النوع والسن، مع حاسبة تكلفة وهامش ربح.</p></div>
+    <div class="c"><h3>فواتير ضريبية</h3><p>نسبة ضريبة وخصم ودفع جزئي وتسديد المتبقي، وترقيم متسلسل وطباعة جاهزة.</p></div>
+    <div class="c"><h3>نتائج وتقارير احترافية</h3><p>تلوين تلقائي للقيم غير الطبيعية، واعتماد الدكتور، وتقرير مطبوع بعمود النتيجة السابقة وسهم الاتجاه.</p></div>
+    <div class="c"><h3>واتساب جاهز</h3><p>رسائل الفاتورة والنتيجة وتذكير المتابعة والحجز بقوالب تعدّلها بنفسك.</p></div>
+    <div class="c"><h3>حجز ومتابعة وتنبيهات</h3><p>حجز زيارة أو سحب منزلي، وداشبورد بتنبيهات المتابعات والنتائج الحرجة والمبالغ المتبقية.</p></div>
+    <div class="c"><h3>مخزون ومصروفات وحسابات</h3><p>كواشف بخصم تلقائي عند اعتماد النتيجة، وتوالف وصيانة ومصروفات، وملخص ربح شهري.</p></div>
+    <div class="c"><h3>مساعد ذكي</h3><p>يكتشف القيم غير المنطقية والتغير المفاجئ ويقترح ملاحظات للدكتور، وتحليل اختياري بـ Claude.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>يبدأ في دقائق</h2><p class="sub">ثلاث خطوات</p>
+  <div class="g">
+    <div class="c"><span class="n">1</span><h3>افتح البرنامج</h3><p>من زر "افتح البرنامج" وادخل بالحساب التجريبي، وغيّر كلمة المرور فوراً.</p></div>
+    <div class="c"><span class="n">2</span><h3>جهّز المعمل</h3><p>اضبط اسم المعمل والضريبة، وأضف مستخدميك وتحاليلك من الإعدادات.</p></div>
+    <div class="c"><span class="n">3</span><h3>اشتغل وتابع</h3><p>سجّل المرضى والفواتير وأدخل النتائج واطبع التقرير وتابع التنبيهات.</p></div>
+  </div>
+</section>
+
+<section id="faq">
+  <h2>أسئلة شائعة</h2><p class="sub">&nbsp;</p>
+  <details><summary>هل البرنامج يحتاج إنترنت؟</summary><p>لا. بعد فتحه أول مرة يعمل بدون إنترنت. الإنترنت مطلوب فقط لإرسال رسائل واتساب أو للتحليل الاختياري بالذكاء الاصطناعي.</p></details>
+  <details><summary>أين تُحفظ بيانات المرضى؟</summary><p>على جهازك داخل المتصفح، ولا تُرفع لأي خادم. من الإعدادات تأخذ نسخة احتياطية عادية أو مشفرة بكلمة مرور.</p></details>
+  <details><summary>هل يدعم أسماء التحاليل بالعربي والإنجليزي؟</summary><p>نعم. لكل تحليل اسم عربي وإنجليزي، ويمكنك إضافة تحليلات جديدة بحقول متعددة ومدى طبيعي حسب النوع والسن.</p></details>
+  <details><summary>هل الذكاء الاصطناعي بيشخّص المرضى؟</summary><p>لا. المساعد يقترح ملاحظات ويكتشف الأخطاء المحتملة كمسودة للدكتور، والقرار النهائي دائماً للطبيب.</p></details>
+</section>
+
+<p class="note">ملاحظة: البيانات محفوظة داخل متصفح كل جهاز، فخذ نسخة احتياطية بانتظام. المساعد الذكي أداة مساعدة للدكتور وليس بديلاً عن التقييم الطبي.</p>
+</main>
+<footer>LabPro &copy; 2026 - برنامج إدارة معامل التحاليل</footer>
+</div>
+</body>
+</html>
